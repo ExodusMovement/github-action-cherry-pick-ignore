@@ -9,7 +9,7 @@ jobs:
     name: release_pull_request
     steps:
     - name: checkout
-      uses: actions/checkout@v1
+      uses: actions/checkout@50fbc622fc4ef5163becd7fab6573eac35f8462e # v1.2.0
     - name: Create PR to branch
       uses: gorillio/github-action-cherry-pick@5d99157299242fa61fe35306682960bb072be182 # 1.2
       with:
